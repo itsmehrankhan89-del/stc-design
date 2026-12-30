@@ -1,0 +1,73 @@
+/* Hallmark · redesign · genre: editorial · copy: verbatim · nav: wordmark, anchors, phone, one button · footer: policy row over statements */
+/* Design tokens. Every colour, size and gap used by the prototype is named here. */
+
+@font-face { font-family: "Poppins"; font-weight: 400; font-display: swap; src: url("../assets/fonts/poppins-400.woff2") format("woff2"); }
+@font-face { font-family: "Poppins"; font-weight: 500; font-display: swap; src: url("../assets/fonts/poppins-500.woff2") format("woff2"); }
+@font-face { font-family: "Poppins"; font-weight: 600; font-display: swap; src: url("../assets/fonts/poppins-600.woff2") format("woff2"); }
+
+:root {
+  /* Neutrals: one ramp, tinted toward the brand purple */
+  --paper: oklch(99.4% 0.003 295);
+  --well: oklch(96.8% 0.011 295);
+  --well-deep: oklch(94% 0.018 295);
+  --line: oklch(90.5% 0.013 295);
+  --edge: oklch(62% 0.03 295);
+  --ink-soft: oklch(50% 0.028 295);
+  --ink-mid: oklch(40% 0.03 295);
+  --ink: oklch(24% 0.038 295);
+  --night: oklch(21% 0.045 295);
+  --on-night: oklch(97% 0.008 295);
+  --on-night-soft: oklch(82% 0.02 295);
+  --night-line: oklch(38% 0.045 295);
+
+  /* Brand purple: actions, selection and the marker on the measuring scale */
+  --brand: #6233bf;
+  --brand-strong: #4d2799;
+  --brand-tint: oklch(95.6% 0.022 298);
+
+  /* Meaning only */
+  --good: oklch(43% 0.09 160);
+  --good-tint: oklch(96% 0.025 160);
+  --danger: #a3214a;
+  --danger-tint: oklch(97% 0.013 5);
+  --star: oklch(70% 0.13 75);
+
+  /* Vial colours, used only behind the vials */
+  --vial-green: oklch(95.4% 0.018 165);
+  --vial-brass: oklch(95.8% 0.022 88);
+
+  --font: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --w-text: 400;
+  --w-label: 500;
+  --w-head: 600;
+
+  --t-display: 4rem;
+  --t-h1: 3rem;
+  --t-h2: 2.5rem;
+  --t-h3: 1.5rem;
+  --t-lead: 1.1875rem;
+  --t-body: 1rem;
+  --t-small: 0.875rem;
+
+  --s-2: 0.125rem; --s-4: 0.25rem; --s-8: 0.5rem; --s-12: 0.75rem; --s-16: 1rem; --s-24: 1.5rem;
+  --s-32: 2rem; --s-40: 2.5rem; --s-64: 4rem; --s-96: 6rem; --s-128: 8rem;
+  --section: var(--s-128);
+  --gutter: 4rem;
+
+  --r-control: 10px;
+  --r-panel: 16px;
+
+  --ease: cubic-bezier(0.2, 0.7, 0.3, 1);
+  --fast: 140ms;
+  --slow: 260ms;
+
+  /* The measuring scale: short ticks, with a long tick every tenth */
+  --tick: 8px;
+}
+
+@media (max-width: 60rem) {
+  :root { --t-display: 3rem; --t-h1: 2.375rem; --t-h2: 2rem; --t-h3: 1.375rem; --section: var(--s-96); --gutter: 1.5rem; }
+}
+@media (max-width: 40rem) {
+  :root { --t-display: 2.375rem; --t-h1: 1.875rem; --t-h2: 1.75rem; --t-h3: 1.25rem; --t-lead: 1.0625rem; --section: var(--s-64); --gutter: 1.25rem; }
+}

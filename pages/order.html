@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your plan | AbundRX</title>
+<meta name="description" content="Choose your treatment and plan.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/order.css">
+<script src="../js/config.js" defer></script>
+<script src="../js/ui.js" defer></script>
+<script src="../data/catalog.js" defer></script>
+<script src="../js/order.js" defer></script>
+</head>
+<body data-root="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="plain-head">
+  <div class="wrap">
+    <a class="logo" href="../index.html" aria-label="AbundRX home"><img src="../assets/images/abundant-wellness-logo.svg" alt="AbundRX" width="172" height="38"></a>
+    <a class="head-phone" href="tel:+18337036818"><i data-icon="phone"></i>+1 833-703-6818</a>
+  </div>
+  <p class="hold" data-hold><span class="wrap"><span data-possessive>Your</span> approval is valid for <b class="num" data-timer>30:00</b></span></p>
+</header>
+
+<main id="main">
+  <section class="plan-hero" aria-labelledby="order-title">
+    <div class="wrap plan-hero-grid">
+      <div>
+        <h1 id="order-title"><span data-possessive>Your</span> <span class="nowrap">GLP-1</span> prescription plan approval!</h1>
+        <p class="lead">You’ll get personalized care for your unique biology with <b>prescribed injectable medication</b>, 1:1 physician guidance, and 24/7 AbundRX support with our own dedicated nursing staff.</p>
+        <dl class="profile">
+          <div><dt>Goal</dt><dd class="num" data-goal>—</dd></div>
+          <div><dt>Metabolism</dt><dd>Fat Protein</dd></div>
+          <div><dt>Start</dt><dd class="num" data-start>—</dd></div>
+        </dl>
+        <a class="btn btn-primary" href="#select">Select Your Plan</a>
+      </div>
+      <figure class="curve" data-curve>
+        <figcaption>Your medication price never goes up — even when your dose increases!</figcaption>
+        <div class="curve-plot">
+          <svg viewBox="0 0 320 180" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+            <path class="curve-area" d="M0 12C23 12 23 15 46 15C69 15 69 26 91 26C114 26 114 58 137 58C160 58 160 110 183 110C206 110 206 147 229 147C251 147 251 162 274 162C297 162 297 166 320 166V180H0Z"/>
+            <path class="curve-line" d="M0 12C23 12 23 15 46 15C69 15 69 26 91 26C114 26 114 58 137 58C160 58 160 110 183 110C206 110 206 147 229 147C251 147 251 162 274 162C297 162 297 166 320 166"/>
+          </svg>
+          <span class="curve-from num" data-start>—</span>
+          <span class="curve-to num" data-goal>—</span>
+        </div>
+        <div class="curve-axis" aria-hidden="true"><span>Today</span><span>8 Weeks</span><span>4 Months</span></div>
+        <p class="small">Illustrative only — results and timing vary.</p>
+      </figure>
+    </div>
+  </section>
+
+  <section class="reco" aria-labelledby="reco-title">
+    <div class="wrap reco-grid">
+      <div class="reco-vial"><img src="../assets/images/vial-semaglutide.webp" alt="Compounded Semaglutide injection vial" width="760" height="760"></div>
+      <div>
+        <h2 id="reco-title">Our Recommendation</h2>
+        <p>Based on your intake form, we recommend <b>Compounded Semaglutide Weekly Injections</b> for the best cost-effective results! Just a simple injection once per week.</p>
+        <p class="small">Note: you can choose whichever medication you prefer, regardless of our recommendation!</p>
+      </div>
+      <dl class="chance"><dt>You have a <b>very high</b> chance of success with GLP-1 medications</dt><dd><span class="num">94.6%</span> Very High</dd></dl>
+    </div>
+  </section>
+
+  <section class="section choose" id="select" aria-labelledby="select-title">
+    <div class="wrap">
+      <header class="choose-head">
+        <div>
+          <h2 id="select-title">Save Over $200 Instantly</h2>
+          <p class="lead">24/7 support + unlimited doctor visits + medication all included.</p>
+        </div>
+        <p><b>Same Price. All Dosage Levels.</b> No hidden fees. Everything included.</p>
+      </header>
+
+      <form class="choose-grid" id="order-form">
+        <div class="choose-steps">
+          <fieldset>
+            <legend><span>Step 1</span> Select Treatment</legend>
+            <p class="step-note">Choose your injection preference below:</p>
+            <div class="meds">
+              <label class="med is-sema">
+                <input type="radio" name="med" value="semaglutide">
+                <span class="med-pic"><img src="../assets/images/vial-semaglutide.webp" alt="" width="760" height="760"><span class="badge">Most popular</span></span>
+                <span class="med-name"><b>Semaglutide</b><span class="box dot" aria-hidden="true"><i data-icon="check"></i></span></span>
+                <span class="med-price">As low as $49</span>
+                <span class="med-text">Weekly injection — the most affordable GLP-1</span>
+                <span class="med-text">Includes doctor consult, unlimited 1:1 support, medication and free shipping</span>
+                <span class="med-form">Available as <b>Weekly injection</b></span>
+              </label>
+              <label class="med is-tirz">
+                <input type="radio" name="med" value="tirzepatide">
+                <span class="med-pic"><img src="../assets/images/vial-tirzepatide.webp" alt="" width="760" height="760"><span class="badge">Most potent</span></span>
+                <span class="med-name"><b>Tirzepatide</b><span class="box dot" aria-hidden="true"><i data-icon="check"></i></span></span>
+                <span class="med-price">As low as $99</span>
+                <span class="med-text">Weekly injection — our most potent GLP-1</span>
+                <span class="med-text">Prescribed by US-based, board-certified clinicians</span>
+                <span class="med-form">Available as <b>Weekly injection</b></span>
+              </label>
+            </div>
+          </fieldset>
+
+          <section class="goal" aria-labelledby="goal-title">
+            <h3 id="goal-title">Your Goal May Take Time</h3>
+            <p>Progress is different for everyone. A longer program gives you more time for clinical guidance, healthy habits, and progress monitoring.</p>
+            <div class="goal-line">
+              <div class="goal-ends"><span>Today <b class="num" data-start>—</b></span><b class="num goal-diff" data-diff></b><span>Your stated goal <b class="num" data-goal>—</b></span></div>
+              <div class="goal-scale" aria-hidden="true"></div>
+            </div>
+            <a class="link" href="#plans">Compare Options</a>
+            <p class="small">Illustrative only — results and timing vary. Treatment requires clinical approval. Results are not guaranteed.</p>
+          </section>
+
+          <fieldset id="plans">
+            <legend><span>Step 2</span> Select Your Plan</legend>
+            <p class="step-note">Lock in your savings — longer plans mean a lower monthly price.</p>
+            <div class="plans" data-plans></div>
+            <p class="small plans-note">Savings compared with the 1-month plan for your selected medication.</p>
+          </fieldset>
+        </div>
+
+        <section class="total" aria-labelledby="total-title">
+          <h3 id="total-title">Your plan</h3>
+          <div class="total-item"><span class="total-pic" data-total-pic><img src="../assets/images/vial-semaglutide.webp" alt="" width="760" height="760"></span><p><b data-total-name></b><span data-total-plan></span></p></div>
+          <p class="total-price" aria-live="polite"><span data-total-lead></span><b class="num" data-total-amount></b><span data-total-trail></span></p>
+          <h4>Everything in Your Plan</h4>
+          <ul class="checks">
+            <li><i data-icon="check"></i>Prescription medication</li>
+            <li><i data-icon="check"></i>Licensed provider care</li>
+            <li><i data-icon="check"></i>Ongoing support</li>
+            <li><i data-icon="check"></i>Free shipping</li>
+            <li><i data-icon="check"></i>Same price at every prescribed dosage level</li>
+            <li><i data-icon="check"></i>No membership fees</li>
+          </ul>
+          <div class="alert" role="alert" data-gate hidden><b>Complete your intake</b><p>Please finish your intake before checking out.</p><a class="link" href="intake.html">Go to the intake</a></div>
+          <button type="submit" class="btn btn-primary btn-wide" data-continue>Continue to Checkout</button>
+          <p class="small" data-hold>Your approval is reserved for <b class="num" data-timer>30:00</b></p>
+        </section>
+
+        <div class="buy-bar is-off" data-buy-bar>
+          <p><b data-total-short></b><span class="num" data-total-bar></span></p>
+          <button type="submit" class="btn btn-primary">Continue to Checkout</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="section care" aria-labelledby="care-title">
+    <div class="wrap care-grid">
+      <div>
+        <h2 id="care-title">What is included?</h2>
+        <p class="lead">You will get <b>everything you need</b> to drop <span data-lose>the weight</span> and keep it off.</p>
+        <dl class="included">
+          <div><dt>Prescription to fast and effective GLP-1 injections</dt><dd>(Cost of medication and all supplies are included)</dd></div>
+          <div><dt>1:1 physician guidance</dt><dd>AbundRX has its own team of in-house nurses to help you get the most out of your weight loss treatment.</dd></div>
+          <div><dt>Weight loss guarantee</dt></div>
+        </dl>
+        <p><b>+ 24/7 support and free shipping!</b></p>
+      </div>
+      <div class="aims">
+        <h3>The goals you will accomplish with your plan</h3>
+        <ul class="checks">
+          <li><i data-icon="check"></i><span data-aim>Lose weight steadily</span></li>
+          <li><i data-icon="check"></i><span>Reset your metabolic “set point” so your body naturally wants to be at <span data-aim-goal>your goal</span></span></li>
+          <li><i data-icon="check"></i><span>Look and feel healthier</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section nextup" aria-labelledby="next-title">
+    <div class="wrap nextup-grid">
+      <h2 id="next-title">What Happens Next?</h2>
+      <ol>
+        <li><h3>Physician Review</h3><p>You’re already pre-qualified. After checkout, a licensed healthcare provider will review your information and begin the approval process.</p></li>
+        <li><h3>Fast Prescription Approval</h3><p>Many reviews are completed quickly, and same-day consultations may be available when clinically appropriate.</p></li>
+        <li><h3>Medication Preparation &amp; Shipping</h3><p>Once approved, your injection kit is prepared and shipped cold-pack. You’ll receive tracking info within 1–2 business days.</p></li>
+        <li><h3>Easy Refills</h3><p>When it’s time for a refill, fill out a simple online form in your AbundRX patient portal. We’ll send email and text updates with tracking.</p></li>
+        <li><h3>Unlimited Support</h3><p>Questions about your progress, side effects, or dosage? You’ll have unlimited, 24/7 access to our nursing team and licensed clinicians.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section proof" aria-labelledby="proof-title">
+    <div class="wrap">
+      <h2 id="proof-title">What makes AbundRX so much better than anything else?</h2>
+      <dl class="numbers">
+        <div><dt>Average reduction in body weight</dt><dd class="num">18%</dd></div>
+        <div><dt>Say it’s the most effective treatment they’ve tried</dt><dd class="num">9/10</dd></div>
+        <div><dt>Average reduction in waist size</dt><dd class="num">6.5"</dd></div>
+        <div><dt>Of patients have kept the weight off</dt><dd class="num">93%</dd></div>
+      </dl>
+      <div class="stories">
+        <div><h2>The results speak for themselves!</h2><p>AbundRX success stories are pouring in.</p></div>
+        <figure><blockquote><p class="story-title">“Nothing else out there like this”</p><p>It really is life changing. I take it once a week and I cannot believe how fast I am losing weight. I just don’t eat like I used to. I’m down to 220 from 245 and I’ve been on it for only 3 months.</p></blockquote><figcaption><b>B. Hunter</b> <span>Verified customer</span></figcaption></figure>
+        <figure><blockquote><p class="story-title">“Losing weight without any effort”</p><p>Clothes that fit me perfectly or were tight are now loose. I just feel different. I feel better, I have more energy. I have not had a single side effect yet.</p></blockquote><figcaption><b>Donna W.</b> <span>Verified customer</span></figcaption></figure>
+        <figure><blockquote><p class="story-title">“90 days in and WOW”</p><p>I’ve been on it for 90 days and I have lost 45 pounds. My clothes are getting really big. My blood sugar has gone down, my blood pressure is very normal, and I have more energy.</p></blockquote><figcaption><b>Deryl H.</b> <span>Verified customer</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section before" aria-labelledby="before-title">
+    <div class="wrap before-grid">
+      <h2 id="before-title">Before you check out</h2>
+      <div class="faq">
+        <details name="faq"><summary><span class="faq-q">How does AbundRX work?</span><i data-icon="plus"></i></summary><p class="faq-a">You get prescription GLP-1 injections from home at one simple monthly price that includes medication, supplies, provider review, and shipping. After checkout you complete your intake form; once your provider approves the prescription, our pharmacy ships within two business days. If your prescription isn’t approved, you receive a full refund.</p></details>
+        <details name="faq"><summary><span class="faq-q">How do I know this is safe?</span><i data-icon="plus"></i></summary><p class="faq-a">Every provider is vetted and licensed to prescribe GLP-1 medications in your state. Our pharmacies are US-based 503A compounding pharmacies, fully licensed and insured. AbundRX maintains LegitScript certification, the telemedicine industry’s most recognized compliance authority.</p></details>
+        <details name="faq"><summary><span class="faq-q">How do I take my injection?</span><i data-icon="plus"></i></summary><p class="faq-a">Small insulin-sized needles are included with your medication. Your provider explains how and when to inject during your telehealth visit. You start on a low dose once per week and step up roughly every four weeks until you reach your full dose. The injection goes into the fatty area of the stomach.</p></details>
+        <details name="faq"><summary><span class="faq-q">What if I need to cancel?</span><i data-icon="plus"></i></summary><p class="faq-a">There are no contracts on month-to-month pricing. Multi-month plans lock in a lower rate for that term. Month-to-month patients can cancel any shipment by emailing support@abundrx.health or calling (833) 703-6818.</p></details>
+        <details name="faq"><summary><span class="faq-q">How much weight will I lose?</span><i data-icon="plus"></i></summary><p class="faq-a">On average, patients using GLP-1 medications lose around 1.5% of body weight per week, or roughly 1–2 pounds. Over 12 weeks that can reach 10%. Everyone’s body is different — the first 30 days are designed to let your body adjust, so don’t rush the process.</p></details>
+        <details name="faq"><summary><span class="faq-q">How is it shipped?</span><i data-icon="plus"></i></summary><p class="faq-a">Prescriptions received before 2pm central ship the same day, next-day via UPS in a temperature-controlled package. Friday–Sunday orders ship Monday to protect the cold chain. Every shipment includes tracking and is fully insured.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="ready on-night" aria-labelledby="ready-title">
+    <div class="wrap ready-grid">
+      <div>
+        <p>Are you ready?</p>
+        <h2 id="ready-title">Start Your Journey Today</h2>
+        <p>You’re approved<span data-range></span><span data-hold>, reserved for <b class="num" data-timer>30:00</b></span></p>
+      </div>
+      <div>
+        <a class="btn btn-light" href="#select">Complete my checkout</a>
+        <p class="small">Prescriptions start at just $79 — no insurance needed</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <img src="../assets/images/abundant-wellness-logo.svg" alt="AbundRX" width="172" height="38">
+      <nav aria-label="Footer">
+        <a data-site="/terms" href="#">Terms &amp; Conditions</a>
+        <a data-site="/privacy" href="#">Privacy Policy</a>
+        <a data-site="/shippingpolicy" href="#">Shipping Policy</a>
+        <a data-site="/refund" href="#">Refund Policy</a>
+        <a data-site="/refund#cancellation-policy" href="#">Cancellation Policy</a>
+        <a data-site="/contact" href="#">Contact Us</a>
+        <a data-site="/hipaa" href="#">HIPAA Notice</a>
+      </nav>
+    </div>
+    <div class="foot-legal">
+      <p>Compounded medications are not FDA-approved and have not been evaluated by the FDA for safety, effectiveness, or quality. Prescription required. Treatment is not appropriate for everyone.</p>
+      <p>Individual results may vary. Treatment outcomes are not guaranteed.</p>
+    </div>
+    <div class="foot-contact">
+      <a href="mailto:support@abundrx.health">support@abundrx.health</a>
+      <a href="tel:+18337036818">+1 833-703-6818</a>
+      <span>12955 Biscayne Blvd, Ste 200, PMB 680, Miami, FL 33181</span>
+      <span>© 2026 AbundRX. All rights reserved</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

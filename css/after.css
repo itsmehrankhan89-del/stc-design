@@ -1,0 +1,21 @@
+/* Confirmation, ID, video and end page */
+.thanks { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--s-64); align-items: start; padding-block: var(--s-96); }
+.thanks h1 { font-size: var(--t-display); line-height: 1.1; overflow-wrap: anywhere; } .thanks-main > * + * { margin-top: var(--s-24); }
+.receipt { padding: var(--s-32); background: var(--well); border-radius: var(--r-panel); }
+.receipt-item { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: var(--s-16); align-items: center; } .receipt-item > span { display: grid; place-items: center; height: 72px; border-radius: var(--r-control); overflow: hidden; } .receipt-item img { width: 66px; height: 66px; }
+.is-sema { background: var(--vial-green); } .is-tirz { background: var(--vial-brass); } .receipt-item p span { display: block; font-size: var(--t-small); color: var(--ink-mid); }
+.receipt-lines { display: grid; gap: var(--s-8); margin-top: var(--s-24); padding-top: var(--s-16); border-top: 1px solid var(--line); } .receipt-lines div { display: flex; justify-content: space-between; } .receipt-lines dt { color: var(--ink-mid); }
+.receipt-lines .is-total { margin-top: var(--s-8); padding-top: var(--s-16); border-top: 1px solid var(--line); font-weight: var(--w-head); font-size: 1.125rem; } .is-total dt { color: var(--ink); }
+.receipt-where { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s-24); margin-top: var(--s-24); padding-top: var(--s-24); border-top: 1px solid var(--line); } .receipt-where h2 { font-size: 1rem; } .receipt-where address { margin-top: var(--s-4); font-style: normal; font-size: 0.9375rem; color: var(--ink-mid); overflow-wrap: anywhere; }
+
+.doc { padding-block: var(--s-96); }
+.doc-form { max-width: 600px; margin-inline: auto; } .doc-form > * + * { margin-top: var(--s-24); } .doc-form h1 { font-size: var(--t-h2); }
+.doc section { padding-block: var(--s-24); border-block: 1px solid var(--line); } .doc section > * + * { margin-top: var(--s-24); }
+.pick { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s-12); } label.btn { cursor: pointer; } label.btn:focus-within { outline: 3px solid var(--brand); outline-offset: 3px; }
+.camera video, .stage video { display: block; width: 100%; max-height: 420px; border-radius: var(--r-panel); background: var(--night); } .camera .btn-row { margin-top: var(--s-12); }
+.picked img { max-width: 100%; max-height: 320px; border-radius: var(--r-control); } .picked figcaption { display: flex; justify-content: space-between; gap: var(--s-16); margin-top: var(--s-8); overflow-wrap: anywhere; } .swap .link { min-height: 44px; }
+.stage { display: grid; place-items: center; min-height: 300px; background: var(--well); border-radius: var(--r-panel); color: var(--ink-soft); }
+#video-name:empty { display: none; }
+dialog > * + * { margin-top: var(--s-16); } dialog h2 { font-size: var(--t-h3); }
+@media (max-width: 60rem) { .thanks { grid-template-columns: minmax(0, 1fr); gap: var(--s-40); padding-block: var(--s-64); } .doc { padding-block: var(--s-64); } }
+@media (max-width: 40rem) { .thanks, .doc { padding-block: var(--s-40); } .thanks .btn { width: 100%; } .receipt { padding: var(--s-24) var(--s-16); } .pick { grid-template-columns: minmax(0, 1fr); } .stage { min-height: 200px; } }

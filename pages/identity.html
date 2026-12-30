@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Identity Verification | AbundRX</title>
+<meta name="description" content="Upload an ID image or give the last 4 digits of your SSN.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/after.css">
+<script src="../js/config.js" defer></script>
+<script src="../js/ui.js" defer></script>
+<script src="../js/after.js" defer></script>
+<script src="../js/documents.js" defer></script>
+</head>
+<body data-root="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="plain-head">
+  <div class="wrap">
+    <a class="logo" href="../index.html" aria-label="AbundRX home"><img src="../assets/images/abundant-wellness-logo.svg" alt="AbundRX" width="172" height="38"></a>
+    <a class="head-phone" href="tel:+18337036818"><i data-icon="phone"></i>+1 833-703-6818</a>
+  </div>
+</header>
+
+<main id="main" class="wrap doc">
+  <form id="identity" class="doc-form" novalidate>
+    <h1>Identity Verification</h1>
+    <p class="lead">Upload an ID image or provide the last 4 digits of SSN before moving to the next required step.</p>
+
+    <section id="by-id" aria-label="ID image">
+      <p>Upload an ID image to verify identity, or choose the SSN option and enter only the last 4 digits.</p>
+      <div class="pick" id="pick">
+        <label class="btn btn-quiet"><i data-icon="file"></i>Select files<input type="file" class="sr-only" id="id-file" accept="image/jpeg,image/png"></label>
+        <button type="button" class="btn btn-quiet" id="camera-open"><i data-icon="camera"></i>Take from camera</button>
+      </div>
+      <div class="camera" id="camera" hidden>
+        <video id="camera-view" autoplay muted playsinline aria-label="Camera preview"></video>
+        <div class="btn-row"><button type="button" class="btn btn-primary" id="camera-take">Capture photo</button><button type="button" class="btn btn-quiet" id="camera-stop">Cancel</button></div>
+      </div>
+      <figure class="picked" id="picked" hidden><img id="preview" alt="Your ID image"><figcaption><span id="picked-name"></span><button type="button" class="link" id="picked-remove">Remove</button></figcaption></figure>
+      <p class="swap">Don’t want to provide your ID? <button type="button" class="link" data-swap="ssn">Provide the last 4 digits of SSN instead</button></p>
+    </section>
+
+    <section id="by-ssn" aria-label="Last 4 SSN" hidden>
+      <div class="field">
+        <label for="ssn">Last 4 SSN</label>
+        <p class="help" id="ssn-help">We use the last 4 digits to verify identity before moving to the next required step.</p>
+        <input class="input num" id="ssn" inputmode="numeric" maxlength="4" autocomplete="off" aria-describedby="ssn-help">
+      </div>
+      <p class="note proto-note">Prototype: type 1234, not a real number. It is not stored.</p>
+      <button type="button" class="link" data-swap="id">Upload an ID image</button>
+    </section>
+
+    <p class="error" id="doc-error" role="alert" tabindex="-1" hidden></p>
+    <p class="small">Provide either ID image or SSN, not both.</p>
+    <button type="submit" class="btn btn-primary btn-wide">Continue</button>
+  </form>
+</main>
+</body>
+</html>

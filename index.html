@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AbundRX: once-weekly GLP-1 injections, reviewed by a licensed provider</title>
+<meta name="description" content="Doctor-prescribed GLP-1 injections delivered to your door. Prescription required. Compounded medications are not FDA-approved.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/landing.css">
+<script src="js/config.js" defer></script>
+<script src="js/ui.js" defer></script>
+<script src="js/landing.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Sale bar. Countdown settings are in js/config.js -->
+<aside class="sale on-night" id="sale" aria-label="AbundRX Winter Sale">
+  <div class="wrap">
+    <p><button type="button" class="sale-open" data-sale-open>Up to $250 off in the Winter Sale</button></p>
+    <p class="sale-clock num" data-clock role="timer" aria-label="Time left in the sale"></p>
+    <a class="btn btn-light btn-small" href="pages/intake.html">Get Started, $49</a>
+  </div>
+</aside>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="AbundRX home"><img src="assets/images/abundant-wellness-logo.svg" alt="AbundRX" width="172" height="38"></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#options">Injection options</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="head-phone" href="tel:+18337036818"><i data-icon="phone"></i>+1 833-703-6818</a>
+    <a class="btn btn-primary btn-small" href="pages/intake.html">Start Your Journey</a>
+    <button type="button" class="menu-btn" data-menu-button aria-expanded="false" aria-controls="menu"><i data-icon="menu"></i><span class="sr-only">Menu</span></button>
+  </div>
+  <nav class="menu" id="menu" aria-label="Mobile">
+    <a href="#how">How it works</a>
+    <a href="#options">Injection options</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#faq">FAQ</a>
+    <a href="tel:+18337036818">+1 833-703-6818</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1 id="hero-title">Achieve steady weight loss <span>Without constantly fighting hunger</span></h1>
+        <p class="lead">As low as <b class="hero-price">$49/mo</b> — doctor-prescribed GLP-1 injections <b>delivered to your door.</b> No insurance. No hidden fees. No clinic visits.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="pages/intake.html">Get Started</a>
+          <a class="btn btn-quiet" href="#options">See pricing</a>
+        </div>
+        <ul class="facts">
+          <li><i data-icon="check"></i>No hidden fees</li>
+          <li><i data-icon="check"></i>Licensed providers</li>
+          <li><i data-icon="check"></i>Cancel anytime</li>
+        </ul>
+        <p class="hero-rating"><span class="stars" aria-hidden="true"><i data-icon="star"></i><i data-icon="star"></i><i data-icon="star"></i><i data-icon="star"></i><i data-icon="star"></i></span>4.8 rating — trusted by thousands of patients</p>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/images/coast-portrait.webp" alt="A smiling woman outdoors by the ocean" width="1000" height="1250" fetchpriority="high">
+      </div>
+      <dl class="hero-proof">
+        <div><dt>Patients helped</dt><dd>290k+</dd></div>
+        <div class="hero-legit"><dt>LegitScript Certified</dt><dd><img src="assets/images/legitscript.svg" alt="LegitScript" width="102" height="114"></dd></div>
+      </dl>
+    </div>
+    <div class="wrap">
+      <ul class="benefits">
+        <li><b>Once-weekly injections.</b> Convenient at-home treatment. No clinic visits required.</li>
+        <li><b>Personalized medical care.</b> Licensed providers guide your treatment and adjust your dosage as needed.</li>
+        <li><b>Affordable, transparent pricing.</b> Semaglutide from $49/mo, Tirzepatide from $79/mo.</li>
+        <li><b>Free home delivery.</b> Your prescribed medication delivered discreetly to your door at no extra cost.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section calc" aria-labelledby="calc-title">
+    <div class="wrap">
+      <div class="calc-head">
+        <h2 id="calc-title">Finally Lose Weight Without Fighting Hunger, Dieting Harder, or Feeling Miserable</h2>
+        <p class="lead">We’ll help you turn off hunger signals and feel full faster with provider-guided GLP-1 treatment — one weekly injection, no white-knuckling it through cravings.</p>
+      </div>
+      <div class="calc-grid">
+        <figure class="compare" data-compare style="--at: 55%">
+          <img src="assets/images/after.webp" alt="Patient after GLP-1 treatment" width="1200" height="670" loading="lazy">
+          <img class="compare-before" src="assets/images/before.webp" alt="Patient before GLP-1 treatment" width="1200" height="670" loading="lazy">
+          <span class="compare-tag is-before" aria-hidden="true">Before</span>
+          <span class="compare-tag is-after" aria-hidden="true">After</span>
+          <span class="compare-line" aria-hidden="true"><span><i data-icon="drag"></i></span></span>
+          <input type="range" min="0" max="100" value="55" aria-label="Compare before and after">
+        </figure>
+        <div class="weigh">
+          <h3>Let’s see how much weight you can shed by the end of fall?</h3>
+          <div class="weigh-now">
+            <label for="weight">Your current weight:</label>
+            <output class="num" for="weight" data-weight>220 lbs</output>
+          </div>
+          <div class="scale">
+            <input type="range" id="weight" min="120" max="400" step="1" value="220" aria-describedby="weigh-note">
+            <div class="scale-ends num" aria-hidden="true"><span>120 lbs</span><span>400 lbs</span></div>
+          </div>
+          <p class="weigh-result"><span>20% of your current weight:</span> <output class="num" for="weight" data-loss>44 lbs</output></p>
+          <p class="small" id="weigh-note">For illustration only. This calculation does not predict individual weight-loss results. Eligibility and treatment decisions are made by a licensed provider based on your full health history.</p>
+        </div>
+      </div>
+      <div class="calc-foot">
+        <ul class="facts">
+          <li><i data-icon="check"></i>LegitScript Certified</li>
+          <li><i data-icon="check"></i>Individualized treatment plans</li>
+          <li><i data-icon="check"></i>Licensed U.S. providers</li>
+          <li><i data-icon="check"></i>Follow-up support available</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="pages/intake.html">Get Started</a>
+          <a class="btn btn-quiet" href="#options">See pricing</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="film" aria-labelledby="film-title">
+    <div class="wrap film-grid">
+      <div class="film-copy">
+        <h2 id="film-title">We’ll help you manage hunger and stay full longer, so you can eat less without constantly thinking about food.</h2>
+        <p>There’s no shame in exploring medical weight care when routine and willpower alone aren’t enough. AbundRX connects patients with licensed providers and a dedicated support team — so you’re not left guessing, waiting, or navigating treatment on your own.</p>
+      </div>
+      <figure class="film-player">
+        <figcaption><b>See how care works at AbundRX:</b></figcaption>
+        <button type="button" class="film-poster" data-film aria-describedby="film-note">
+          <img src="assets/images/patient-with-vials.webp" alt="" width="860" height="736" loading="lazy">
+          <span class="film-play"><i data-icon="play"></i></span>
+          <span class="sr-only">Play the video</span>
+        </button>
+        <p class="small film-meta"><span>~ 56 sec</span><span>No pressure — just clarity</span></p>
+        <p class="note" id="film-note" data-film-note role="status" hidden></p>
+      </figure>
+    </div>
+  </section>
+
+  <section class="ask on-night" aria-labelledby="ask-title">
+    <div class="wrap ask-grid">
+      <h2 id="ask-title">Ready to find out if a weekly injection plan may be right for you?</h2>
+      <div>
+        <div class="btn-row">
+          <a class="btn btn-light" href="pages/intake.html">Let’s Go!</a>
+          <a class="btn btn-quiet" href="#options">See pricing</a>
+        </div>
+        <ul class="facts">
+          <li><i data-icon="check"></i>No hidden fees</li>
+          <li><i data-icon="check"></i>No obligation</li>
+          <li><i data-icon="check"></i>Cancel anytime</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section steps" id="how" aria-labelledby="steps-title">
+    <div class="wrap steps-grid">
+      <div>
+        <h2 id="steps-title">Get your care plan started in a few simple steps</h2>
+        <p class="lead">Provider-guided care, without long clinic waits or guesswork about what happens next.</p>
+        <ol class="steps-list">
+          <li><span>Today</span><b>Complete a short online intake</b></li>
+          <li><span>Next</span><b>A licensed provider reviews your information</b></li>
+          <li><span>If treatment is appropriate</span><b>Your provider may write a prescription</b></li>
+          <li><span>Discreet delivery to your door</span><b>A licensed pharmacy prepares and ships your medication</b></li>
+          <li><span>Ongoing care &amp; support</span><b>Begin treatment with follow-up support</b></li>
+        </ol>
+      </div>
+      <div class="steps-phone">
+        <img src="assets/images/intake-phone.webp" alt="The AbundRX intake on a phone, asking for height and weight" width="780" height="1520" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="options" id="options" aria-labelledby="options-title">
+    <div class="wrap">
+      <div class="options-head">
+        <h2 id="options-title">Medications in stock, ready to ship.</h2>
+        <p class="lead">Injection options available — prescribed only when a licensed provider finds treatment appropriate.</p>
+      </div>
+      <div class="products">
+        <article class="product is-sema">
+          <div class="product-vial"><img src="assets/images/vial-semaglutide.webp" alt="Compounded Semaglutide injection vial" width="760" height="760" loading="lazy"></div>
+          <div class="product-main">
+            <h3>Compounded Semaglutide</h3>
+            <p>Once-weekly injection</p>
+            <p class="product-price"><span>As low as</span> <b class="num">$49<small>/mo</small></b></p>
+            <ul class="checks">
+              <li><i data-icon="check"></i><span><b>Supports healthy weight management</b> by helping you feel fuller for longer</span></li>
+              <li><i data-icon="check"></i><span><b>Helps reduce appetite</b> and manage cravings</span></li>
+              <li><i data-icon="check"></i><span><b>Convenient once-weekly injections</b> at home</span></li>
+              <li><i data-icon="check"></i><span><b>Personalized dosing by your medical provider</b> to fit your goals and needs</span></li>
+              <li><i data-icon="check"></i><span><b>Medical care and free shipping included</b> with your treatment plan</span></li>
+            </ul>
+            <a class="btn btn-primary" href="pages/intake.html">Check Eligibility<span class="sr-only"> for semaglutide</span></a>
+          </div>
+        </article>
+        <article class="product is-tirz">
+          <div class="product-vial"><img src="assets/images/vial-tirzepatide.webp" alt="Compounded Tirzepatide injection vial" width="760" height="760" loading="lazy"></div>
+          <div class="product-main">
+            <h3>Compounded Tirzepatide</h3>
+            <p>Once-weekly injection</p>
+            <p class="product-price"><span>As low as</span> <b class="num">$79<small>/mo</small></b></p>
+            <ul class="checks">
+              <li><i data-icon="check"></i><span><b>Dual-action support</b> targeting both GLP-1 and GIP pathways</span></li>
+              <li><i data-icon="check"></i><span><b>Helps with appetite control</b> and longer-lasting fullness</span></li>
+              <li><i data-icon="check"></i><span><b>Convenient once-weekly injections</b> at home</span></li>
+              <li><i data-icon="check"></i><span><b>Personalized dosing by your medical provider</b> to fit your goals and needs</span></li>
+              <li><i data-icon="check"></i><span><b>Medical care and free shipping included</b> with your treatment plan</span></li>
+            </ul>
+            <a class="btn btn-primary" href="pages/intake.html">Check Eligibility<span class="sr-only"> for tirzepatide</span></a>
+          </div>
+        </article>
+      </div>
+      <div class="options-foot">
+        <div class="promises">
+          <p><b>Same Price at Every Dosage Level</b> Your dose may change. Your price won’t.</p>
+          <p><b>No Membership Fees</b> No hidden charges. Medical care and shipping included.</p>
+        </div>
+        <div class="small options-legal">
+          <p>Compounded medications are not FDA-approved. Prescription subject to medical evaluation.</p>
+          <p>AbundRX offers injectable GLP-1 treatment options only — no oral or sublingual products are available. Compounded medications have not been evaluated by the FDA for safety, effectiveness, or quality. Prescription required. Treatment is not appropriate for everyone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap reviews-head">
+      <div>
+        <h2 id="reviews-title">290k+ Happy Customers :)</h2>
+        <p class="lead">Real results, real people — reviews from AbundRX patients.</p>
+      </div>
+      <div class="reviews-nav">
+        <button type="button" class="round" data-prev aria-label="Previous testimonial"><i data-icon="left"></i></button>
+        <button type="button" class="round" data-next aria-label="Next testimonial"><i data-icon="right"></i></button>
+      </div>
+    </div>
+    <ul class="reviews-row" data-reviews tabindex="0" aria-label="Patient reviews">
+      <li><img src="assets/images/review-susan.webp" alt="" width="264" height="300" loading="lazy"><div><p class="review-loss num">36 lbs</p><blockquote>“This felt like the first time a program worked with my body instead of against it.”</blockquote><p class="review-who"><b>Susan</b><span class="stars" data-stars="5"></span><span>Verified customer</span></p></div></li>
+      <li><img src="assets/images/review-meghan.webp" alt="" width="264" height="300" loading="lazy"><div><p class="review-loss num">29 lbs</p><blockquote>“It was reassuring to know a licensed clinician was reviewing everything.”</blockquote><p class="review-who"><b>Meghan</b><span class="stars" data-stars="4.5"></span><span>Verified customer</span></p></div></li>
+      <li><img src="assets/images/review-kola.webp" alt="" width="264" height="300" loading="lazy"><div><p class="review-loss num">42 lbs</p><blockquote>“I finally understood why past attempts never lasted — and what to do differently.”</blockquote><p class="review-who"><b>Kala</b><span class="stars" data-stars="5"></span><span>Verified customer</span></p></div></li>
+      <li><img src="assets/images/review-lola.webp" alt="" width="264" height="300" loading="lazy"><div><p class="review-loss num">34 lbs</p><blockquote>“Simple process, real support, and it didn’t feel pushy.”</blockquote><p class="review-who"><b>Lola</b><span class="stars" data-stars="5"></span><span>Verified customer</span></p></div></li>
+      <li><img src="assets/images/review-sue.webp" alt="" width="264" height="300" loading="lazy"><div><p class="review-loss num">34 lbs</p><blockquote>“The quiz was quick and the next steps were clear. No guessing.”</blockquote><p class="review-who"><b>Sue</b><span class="stars" data-stars="4.5"></span><span>Verified customer</span></p></div></li>
+      <li><img src="assets/images/review-elly.webp" alt="" width="264" height="300" loading="lazy"><div><p class="review-loss num">34 lbs</p><blockquote>“No pressure - just a plan that finally made sense.”</blockquote><p class="review-who"><b>Elly</b><span class="stars" data-stars="5"></span><span>Verified customer</span></p></div></li>
+    </ul>
+    <div class="wrap"><p class="small">Individual results may vary and treatment outcomes are not guaranteed. Reviews reflect the experiences of individual patients.</p></div>
+  </section>
+
+  <section class="providers" aria-labelledby="providers-title">
+    <div class="wrap providers-grid">
+      <div class="providers-copy">
+        <h2 id="providers-title">Meet the licensed providers who support patient care.</h2>
+        <p>Licensed providers review your information, make treatment decisions, and guide ongoing care.</p>
+        <a class="btn btn-quiet" href="pages/intake.html">Take the Assessment</a>
+        <p class="small">Individual results may vary. Treatment outcomes are not guaranteed.</p>
+      </div>
+      <ul class="providers-list">
+        <li><img src="assets/images/provider-jonathan-carter.webp" alt="" width="360" height="284" loading="lazy"><h3>Dr. Jonathan M. Carter</h3><p class="small">Licensed provider</p></li>
+        <li><img src="assets/images/provider-david-mansour.webp" alt="" width="360" height="284" loading="lazy"><h3>Dr. David Mansour</h3><p class="small">Licensed provider</p></li>
+        <li><img src="assets/images/provider-ana-lisa-carr.webp" alt="" width="360" height="284" loading="lazy"><h3>Dr. Ana Lisa Carr</h3><p class="small">Licensed provider</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section questions" id="faq" aria-labelledby="faq-title">
+    <div class="wrap questions-grid">
+      <div>
+        <h2 id="faq-title">We’ve got you.</h2>
+        <p class="lead">You have questions, we have answers.</p>
+      </div>
+      <div class="faq" data-faq>
+        <details name="faq"><summary><img class="faq-face" src="assets/images/asker-1.webp" alt="" width="128" height="128" loading="lazy"><span><span class="faq-who">Michelle from Texas asks,</span><span class="faq-q">What is the cost to begin?</span></span><i data-icon="plus"></i></summary><p class="faq-a has-face">Your starting cost depends on the care option recommended for you. Programs are as low as $49/mo for semaglutide-based care and $79/mo for tirzepatide-based care. Pricing is designed to be straightforward and may include provider review, care planning, follow-up support, and medication fulfillment if prescribed. Final pricing may vary depending on the treatment path selected through clinical review.</p></details>
+        <details name="faq"><summary><img class="faq-face" src="assets/images/asker-2.webp" alt="" width="128" height="128" loading="lazy"><span><span class="faq-who">Sarah from Florida asks,</span><span class="faq-q">Do you offer non-injectable options?</span></span><i data-icon="plus"></i></summary><p class="faq-a has-face">No. AbundRX offers injectable GLP-1 treatment options only. Both semaglutide-based and tirzepatide-based care are administered as a once-weekly subcutaneous injection. We do not offer oral tablets, sublingual drops, or any other non-injectable formulation.</p></details>
+        <details name="faq"><summary><img class="faq-face" src="assets/images/asker-3.webp" alt="" width="128" height="128" loading="lazy"><span><span class="faq-who">Diana from Ohio asks,</span><span class="faq-q">Is this program right for me?</span></span><i data-icon="plus"></i></summary><p class="faq-a has-face">Not every treatment option is appropriate for every patient. A licensed provider may review your health history, current needs, and care goals to help determine whether treatment may be appropriate and which path, if any, may be a suitable fit.</p></details>
+        <details name="faq"><summary><img class="faq-face" src="assets/images/asker-4.webp" alt="" width="128" height="128" loading="lazy"><span><span class="faq-who">Eric from Virginia asks,</span><span class="faq-q">What happens after I enroll?</span></span><i data-icon="plus"></i></summary><p class="faq-a has-face">After you complete the online intake, your information may be reviewed by a licensed provider. If treatment may be appropriate, your provider may recommend next steps and a care plan may be established. If prescribed, medication may be prepared by a licensed pharmacy and shipped to your home where permitted.</p></details>
+        <details name="faq"><summary><img class="faq-face" src="assets/images/asker-5.webp" alt="" width="128" height="128" loading="lazy"><span><span class="faq-who">Jasmine from Arizona asks,</span><span class="faq-q">Are compounded medications FDA-approved?</span></span><i data-icon="plus"></i></summary><p class="faq-a has-face">No. Compounded medications are not FDA-approved and have not been evaluated by the FDA for safety, effectiveness, or quality. If compounded medication is prescribed, it is prepared by a licensed pharmacy based on a provider’s clinical determination.</p></details>
+        <details name="faq"><summary><img class="faq-face" src="assets/images/asker-6.webp" alt="" width="128" height="128" loading="lazy"><span><span class="faq-who">Ashley from Georgia asks,</span><span class="faq-q">How long does it take to get started?</span></span><i data-icon="plus"></i></summary><p class="faq-a has-face">The online intake takes only a few minutes. Timing for provider review, prescribing, and shipping can vary depending on clinical review, pharmacy processing, and delivery timing.</p></details>
+        <details name="faq"><summary><img class="faq-face" src="assets/images/asker-7.webp" alt="" width="128" height="128" loading="lazy"><span><span class="faq-who">Nathan from Washington asks,</span><span class="faq-q">Will I receive support after I begin?</span></span><i data-icon="plus"></i></summary><p class="faq-a has-face">Follow-up support may be available throughout the treatment experience. You can reach the support team at support@abundrx.health or +1 833-703-6818.</p></details>
+        <details name="faq"><summary><img class="faq-face" src="assets/images/asker-8.webp" alt="" width="128" height="128" loading="lazy"><span><span class="faq-who">Karen from Colorado asks,</span><span class="faq-q">Do I need a prescription?</span></span><i data-icon="plus"></i></summary><p class="faq-a has-face">Prescription treatment may be available only after review by a licensed provider. Medication options are determined through clinical assessment, and treatment is not appropriate for everyone.</p></details>
+        <details name="faq"><summary><img class="faq-face" src="assets/images/asker-9.webp" alt="" width="128" height="128" loading="lazy"><span><span class="faq-who">Marcus from Illinois asks,</span><span class="faq-q">How is my medication shipped?</span></span><i data-icon="plus"></i></summary><p class="faq-a has-face">If prescribed, medication may be prepared by a licensed pharmacy and shipped to your home where permitted. Expedited delivery at no additional cost.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing on-night" aria-labelledby="closing-title">
+    <div class="wrap">
+      <h2 id="closing-title">Explore whether a weekly GLP-1 injection plan may be right for you.</h2>
+      <p class="lead">Provider-guided medical weight care, accessed from home — with individualized planning, clear next steps, and follow-up support throughout treatment.</p>
+      <a class="btn btn-light" href="pages/intake.html">Get Started</a>
+      <ul class="facts">
+        <li><i data-icon="check"></i>Simple online intake</li>
+        <li><i data-icon="check"></i>Takes a few minutes</li>
+        <li><i data-icon="check"></i>No obligation</li>
+      </ul>
+    </div>
+  </section>
+
+  <ul class="wrap service">
+    <li>Straightforward pricing</li>
+    <li>Expedited delivery at no additional cost</li>
+    <li>Provider-guided plans and follow-up support</li>
+    <li>Transparent pricing information</li>
+  </ul>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="logo" href="index.html" aria-label="AbundRX home"><img src="assets/images/abundant-wellness-logo.svg" alt="AbundRX. Lose weight. Gain life." width="172" height="38"></a>
+      <nav aria-label="Footer">
+        <a data-site="/terms" href="#">Terms of Use</a>
+        <a data-site="/privacy" href="#">Privacy Policy</a>
+        <a data-site="/shippingpolicy" href="#">Shipping Policy</a>
+        <a data-site="/contact" href="#">Contact Us</a>
+      </nav>
+    </div>
+    <div class="foot-info">
+      <div>
+        <h2>Important Information</h2>
+        <a href="https://www.legitscript.com/websites/?checker_keywords=abundrx.health" target="_blank" rel="noopener noreferrer" title="Verify LegitScript Approval for www.abundrx.health"><img src="assets/images/legitscript.svg" alt="Verify LegitScript Approval for www.abundrx.health" width="102" height="114" loading="lazy"></a>
+      </div>
+      <div class="foot-grid">
+        <section><h3>Medical care and eligibility</h3><p>AbundRX.health is operated by Abundant Wellness Corp., a patient-management platform. AbundRX does not provide medical care, prescribe medication, or operate a pharmacy. Completing the online assessment does not create a clinician-patient relationship with AbundRX. Independent licensed clinicians through Beluga Health evaluate eligible patients after checkout and decide whether treatment or a prescription is appropriate. Payment does not guarantee a prescription. Treatment availability varies by state.</p></section>
+        <section><h3>Compounded medications</h3><p>Compounded GLP-1 medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality before they are marketed. AbundRX does not make or dispense medications. Ask your clinician about the risks, benefits, and alternatives. Medication you receive may look different from images on this site.</p></section>
+        <section><h3>Results and testimonials</h3><p>Where shown, patient-reported outcomes are based on information patients provided at intake and approximately every three to four weeks thereafter. Individual experiences vary and do not guarantee what you will experience.</p></section>
+        <section><h3>Pharmacy fulfillment</h3><p>If a prescription is issued, an independent pharmacy handles dispensing and fulfillment. Participating pharmacies may include Promise Pharmacy, New Life RX, and MediVera Compounding Pharmacy. Availability and routing can change, and no specific pharmacy is guaranteed. Refer to your order information for the pharmacy handling your prescription.</p></section>
+      </div>
+    </div>
+    <div class="foot-emergency">
+      <h3>Not for emergencies</h3>
+      <p>Website content is informational and is not a substitute for professional medical advice, diagnosis, or treatment. If you are experiencing a medical emergency, <a href="tel:911">call 911</a>.</p>
+    </div>
+    <div class="foot-contact">
+      <strong>Abundant Wellness Corp.</strong>
+      <a href="mailto:support@abundrx.health">support@abundrx.health</a>
+      <a href="tel:+18337036818">833-703-6818</a>
+    </div>
+  </div>
+</footer>
+
+<!-- The full offer. Opens from the sale bar, or by itself if saleOpensItself is true -->
+<dialog id="offer" class="offer" aria-labelledby="offer-title">
+  <button type="button" class="dialog-close" data-close aria-label="Close offer"><i data-icon="close"></i></button>
+  <h2 id="offer-title">Up to $250 off <span>in the Winter Sale</span></h2>
+  <p class="offer-clock"><span class="num" data-clock role="timer" aria-label="Time left in the sale"></span> Limited Time</p>
+  <p>Unlock <b>Premium Access for $49</b> with fast, free shipping. Personalized care from licensed medical providers, all from home.</p>
+  <button type="button" class="btn btn-primary btn-wide" data-close>Claim My $250 Savings</button>
+  <ul class="facts">
+    <li><i data-icon="check"></i>Licensed medical providers</li>
+    <li><i data-icon="check"></i>Simple online intake</li>
+    <li><i data-icon="check"></i>Fast, free shipping</li>
+  </ul>
+  <p class="small">Prescription required. Eligibility determined by a licensed provider. Offer terms apply.</p>
+</dialog>
+</body>
+</html>

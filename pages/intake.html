@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your intake | AbundRX</title>
+<meta name="description" content="Answer a few health questions so a licensed clinician can review whether treatment is right for you.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/intake.css">
+<script src="../js/config.js" defer></script>
+<script src="../js/ui.js" defer></script>
+<script src="../data/intake-schema.js" defer></script>
+<script src="../js/engine.js" defer></script>
+<script src="../js/intake.js" defer></script>
+</head>
+<body class="intake" data-root="../">
+<a class="skip" href="#main">Skip to the question</a>
+
+<div class="intake-shell">
+  <header class="rail">
+    <a class="logo" href="../index.html" aria-label="AbundRX home"><img src="../assets/images/abundant-wellness-logo.svg" alt="AbundRX" width="172" height="38"></a>
+    <!-- Filled in by js/intake.js: the four parts and the measuring scale that tracks progress -->
+    <div class="progress" id="progress"></div>
+    <a class="head-phone" href="tel:+18337036818"><i data-icon="phone"></i>+1 833-703-6818</a>
+  </header>
+
+  <main id="main" class="screen">
+    <form id="form" novalidate>
+      <div id="screen"></div>
+      <div class="actions" id="actions">
+        <button type="button" class="btn btn-quiet" id="back"><i data-icon="left"></i>Back</button>
+        <button type="submit" class="btn btn-primary" id="next">Continue</button>
+      </div>
+    </form>
+    <section class="state" id="state" tabindex="-1" hidden></section>
+  </main>
+</div>
+<noscript><p class="wrap">This prototype needs JavaScript to show the intake questions.</p></noscript>
+</body>
+</html>

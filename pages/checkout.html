@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout | AbundRX</title>
+<meta name="description" content="Enter your delivery and payment details.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/checkout.css">
+<script src="../js/config.js" defer></script>
+<script src="../js/ui.js" defer></script>
+<script src="../data/catalog.js" defer></script>
+<script src="../data/intake-schema.js" defer></script>
+<script src="../js/checkout.js" defer></script>
+</head>
+<body data-root="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="plain-head">
+  <div class="wrap">
+    <a class="logo" href="../index.html" aria-label="AbundRX home"><img src="../assets/images/abundant-wellness-logo.svg" alt="AbundRX" width="172" height="38"></a>
+    <a class="head-phone" href="tel:+18337036818"><i data-icon="phone"></i>+1 833-703-6818</a>
+  </div>
+  <p class="ship-note"><span class="wrap"><b>Free discreet shipping, provider reviewed</b> Prescribed and shipped within 48 hours of approval.</span></p>
+</header>
+
+<main id="main" class="wrap pay-grid">
+  <h1 class="sr-only">Checkout</h1>
+
+  <details class="summary" id="summary" open>
+    <summary>
+      <span class="summary-pic" data-pic><img src="../assets/images/vial-semaglutide.webp" alt="" width="760" height="760"></span>
+      <span class="summary-name"><b>Order Summary</b><span data-name></span></span>
+      <span class="summary-now num" data-total></span>
+      <i data-icon="down"></i>
+    </summary>
+    <div class="summary-body">
+      <dl class="lines">
+        <div><dt data-plan></dt><dd class="num" data-price></dd></div>
+        <div><dt>Doctor consultation</dt><dd>Free</dd></div>
+        <div><dt>Shipping</dt><dd>Free</dd></div>
+        <div data-discount-row hidden><dt>Discount</dt><dd class="num" data-discount></dd></div>
+      </dl>
+      <form class="coupon" id="coupon-form" novalidate>
+        <label for="coupon">Coupon/Promo code</label>
+        <div><input class="input" id="coupon" autocomplete="off"><button type="submit" class="btn btn-quiet" id="coupon-btn">Apply</button></div>
+        <p id="coupon-msg" role="status"></p>
+      </form>
+      <div class="lines-total"><p><b>Total today</b><span>Cancel anytime</span></p><b class="num" data-total></b></div>
+      <p class="small renewal">You’re paying <b data-total></b> today, which covers <span data-term></span> of treatment (<span data-monthly></span>/mo). In <span data-term></span>, your plan will renew at <b data-total></b> unless you cancel before then.</p>
+      <p class="small">Questions about your order? <a href="tel:+18337036818">+1 833-703-6818</a> or <a href="mailto:support@abundrx.health">support@abundrx.health</a></p>
+    </div>
+  </details>
+
+  <form id="pay" class="pay" novalidate>
+    <section aria-labelledby="contact-title">
+      <h2 id="contact-title"><span>1</span> Contact information</h2>
+      <p class="sub">Where should we send your receipt and order updates?</p>
+      <div class="fields" data-contact>
+        <div class="field wide"><label for="email">Email</label><input class="input" id="email" name="email" type="email" autocomplete="email" placeholder="you@email.com" required></div>
+        <div class="field"><label for="firstName">First name</label><input class="input" id="firstName" name="firstName" autocomplete="given-name" required></div>
+        <div class="field"><label for="lastName">Last name</label><input class="input" id="lastName" name="lastName" autocomplete="family-name" required></div>
+        <div class="field wide"><label for="phone">Phone number</label><input class="input" id="phone" name="phone" type="tel" autocomplete="tel-national" placeholder="(555) 000-0000" pattern="\(\d{3}\) \d{3}-\d{4}" maxlength="18" data-error="Enter a 10-digit phone number" required></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="shipping-title">
+      <h2 id="shipping-title"><span>2</span> Shipping address <b class="saved" id="saved" role="status"></b></h2>
+      <p class="sub">Where should we deliver your order?</p>
+      <div class="fields" data-contact>
+        <div class="field wide"><label for="street">Street address</label><input class="input" id="street" name="street" data-label="Address" autocomplete="address-line1" required></div>
+        <div class="field wide"><label for="apartment">Apt, suite, unit <span class="optional">(optional)</span></label><input class="input" id="apartment" name="apartment" autocomplete="address-line2"></div>
+        <div class="field"><label for="city">City</label><input class="input" id="city" name="city" autocomplete="address-level2" required></div>
+        <div class="field"><label for="zip">ZIP code</label><input class="input num" id="zip" name="zip" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}" maxlength="5" data-error="ZIP code must contain 5 digits" required></div>
+        <div class="field"><label for="state">State</label><select class="input" id="state" name="state" autocomplete="address-level1" data-states required><option value="">Select state</option></select></div>
+        <div class="field"><label for="country">Country</label><select class="input" id="country" name="country" autocomplete="country-name"><option>United States</option></select></div>
+      </div>
+      <div class="alert" id="save-error" role="alert" hidden><b>Couldn’t save your details</b><p>We could not save your address. Please try again.</p></div>
+      <button type="button" class="btn btn-primary btn-wide" id="save">Save and Continue</button>
+    </section>
+
+    <section aria-labelledby="payment-title" id="payment">
+      <h2 id="payment-title"><span>3</span> Payment</h2>
+      <p class="sub" id="payment-sub">Save your contact and shipping details to continue.</p>
+      <fieldset id="payment-fields" hidden>
+        <legend class="sr-only">Card details</legend>
+        <p class="cards"><span data-brand="visa">Visa</span><span data-brand="mc">Mastercard</span></p>
+        <div class="fields" data-card>
+          <div class="field wide"><label for="cardNumber">Card number</label><input class="input num" id="cardNumber" name="cardNumber" inputmode="numeric" autocomplete="off" placeholder="0000 0000 0000 0000" pattern="[0-9 ]{16,19}" maxlength="19" data-error="Card number must be between 13 and 19 digits." required></div>
+          <div class="field wide"><label for="cardName">Name on card</label><input class="input" id="cardName" name="cardName" autocomplete="off" pattern=".{2,}" required></div>
+          <div class="field"><label for="cardExpiry">Expiration date</label><input class="input num" id="cardExpiry" name="cardExpiry" inputmode="numeric" autocomplete="off" placeholder="MM/YY" pattern="(0[1-9]|1[0-2])/[0-9]{2}" maxlength="5" data-error="Use MM/YY format" required></div>
+          <div class="field"><label for="cardCvv">CVV</label><input class="input num" id="cardCvv" name="cardCvv" inputmode="numeric" autocomplete="off" placeholder="123" pattern="[0-9]{3,4}" maxlength="4" data-error="CVV must contain 3 or 4 digits" required></div>
+        </div>
+        <label class="tick"><input type="checkbox" id="same" checked><span class="box" aria-hidden="true"><i data-icon="check"></i></span><span>Billing address same as shipping</span></label>
+        <fieldset id="billing" hidden disabled>
+          <legend>Billing address</legend>
+          <div class="fields">
+            <div class="field"><label for="billingFirstName">First name</label><input class="input" id="billingFirstName" name="billingFirstName" required></div>
+            <div class="field"><label for="billingLastName">Last name</label><input class="input" id="billingLastName" name="billingLastName" required></div>
+            <div class="field wide"><label for="billingStreet">Street address</label><input class="input" id="billingStreet" name="billingStreet" data-label="Address" required></div>
+            <div class="field wide"><label for="billingApartment">Apt, suite, unit <span class="optional">(optional)</span></label><input class="input" id="billingApartment" name="billingApartment"></div>
+            <div class="field"><label for="billingCity">City</label><input class="input" id="billingCity" name="billingCity" required></div>
+            <div class="field"><label for="billingZip">ZIP code</label><input class="input num" id="billingZip" name="billingZip" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" data-error="ZIP code must contain 5 digits" required></div>
+            <div class="field"><label for="billingState">State</label><select class="input" id="billingState" name="billingState" data-states required><option value="">Select state</option></select></div>
+            <div class="field"><label for="billingCountry">Country</label><select class="input" id="billingCountry" name="billingCountry"><option>United States</option></select></div>
+          </div>
+        </fieldset>
+        <div class="small card-terms">
+          <p>By providing your card information, you allow ABUNDRX to charge your card for future payments in accordance with their terms.</p>
+          <p>You will be billed as <b>ABUNDRX</b> on your card statement.</p>
+        </div>
+        <div class="consent">
+          <label class="tick" id="consent-box"><input type="checkbox" id="consent"><span class="box" aria-hidden="true"><i data-icon="check"></i></span><span>I understand I’ll be charged <b data-total></b> today for my <span data-term-plan></span>. My plan will automatically renew in <span data-term></span> for <b data-total></b> unless I cancel first. I can cancel by phone, email, or website chat.</span></label>
+          <p class="error" id="consent-error" hidden>Please tick the box above to confirm you agree before we can start your treatment.</p>
+        </div>
+        <div class="alert" id="pay-error" role="alert" hidden><b>Checkout failed</b><p>We could not place the order. Please try again.</p></div>
+        <button type="submit" class="btn btn-primary btn-wide" id="pay-btn">Continue</button>
+        <p class="small secure"><i data-icon="lock"></i>SSL Secure Checkout. Protected by 256-bit encryption.</p>
+      </fieldset>
+    </section>
+
+    <p class="legal">By continuing, I confirm I have read and agree to AbundRX Corp Telehealth Visit Policy, Privacy Policy, Shipping Policy, and all Terms and Conditions, consent to the collection, use, processing, and disclosure of my PHI, and authorize healthcare services via telehealth. I authorize AbundRX Corp to enroll me in an auto-renewing subscription and to charge my saved payment method at the specified recurring intervals until I cancel in accordance with the Terms and Conditions; I understand failed payments may be retried, I am responsible for all resulting amounts and fees, and cancellation only stops future charges, with any refunds governed solely by the AbundRX Corp Refund Policy. I agree that my order is a binding, final transaction, that refunds are only available as stated in the AbundRX Corp Refund Policy, that cancellation fees may apply, and that multi-month packages will not be refunded for unused medication or remaining months; I attest that all medical information I provide is complete and accurate, release the provider and affiliated entities from liability arising from errors or omissions in my submissions, and confirm I understand the potential risks and serious adverse effects of treatment and am proceeding voluntarily. Full terms and conditions: <a href="#policies">see below</a></p>
+  </form>
+</main>
+
+<footer class="foot" id="policies">
+  <div class="wrap foot-top">
+    <span>We accept Visa and Mastercard</span>
+    <nav aria-label="Checkout policies">
+      <a data-site="/refund" href="#">Refund Policy</a>
+      <a data-site="/shippingpolicy" href="#">Shipping</a>
+      <a data-site="/privacy" href="#">Privacy Policy</a>
+      <a data-site="/terms" href="#">Terms of Service</a>
+      <a data-site="/refund#cancellation-policy" href="#">Cancellation</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
